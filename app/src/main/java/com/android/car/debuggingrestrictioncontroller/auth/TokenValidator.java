@@ -38,7 +38,6 @@ import javax.net.ssl.SSLSessionContext;
 
 public final class TokenValidator {
 
-  private static final String TAG = TokenValidator.class.getSimpleName();
   private static final String TOKEN_ISSUER_HOST_NAME = BuildConfig.TOKEN_ISSUER_HOST_NAME;
   private static final HostnameVerifier HOSTNAME_VERIFIER =
       HttpsURLConnection.getDefaultHostnameVerifier();

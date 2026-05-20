@@ -26,7 +26,6 @@ import com.google.firebase.auth.FirebaseUser;
 
 public class LoginViewModel extends ViewModel {
 
-  private static final String TAG = LoginViewModel.class.getSimpleName();
   private static final int ERROR_USER_LOGOUT = -12001;
   private static final int ERROR_INVALID_INPUTS = -12002;
   private static final int ERROR_AUTH_FAILED = -12003;
