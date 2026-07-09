@@ -32,7 +32,6 @@ import java.util.Map;
 
 public class TokenViewModel extends ViewModel {
 
-  private static final String TAG = TokenViewModel.class.getSimpleName();
   private static final String TOKEN_ISSUER_API_NAME = BuildConfig.TOKEN_ISSUER_API_NAME;
 
   private static final String FIELD_NONCE = "nonce";
